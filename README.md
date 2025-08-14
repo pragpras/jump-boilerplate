@@ -1,0 +1,1 @@
+Deployed site: https://jump-boilerplate.vercel.app/
